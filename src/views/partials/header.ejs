@@ -1,0 +1,13 @@
+<header>
+    <nav>
+        <h1>TODO App for Developers</h1>
+        <ul>
+            <% if (user) { %>
+                <li><a href="/logout">Logout</a></li>
+            <% } else { %>
+                <li><a href="/login">Login</a></li>
+                <li><a href="/signup">Signup</a></li>
+            <% } %>
+        </ul>
+    </nav>
+</header>

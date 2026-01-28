@@ -1,0 +1,44 @@
+<h2>My Tasks</h2>
+
+<!-- Add new task -->
+<form action="/tasks" method="POST" class="task-form">
+    <input type="text" name="title" placeholder="Task title" required>
+    <textarea name="description" placeholder="Description"></textarea>
+    <button type="submit">Add Task</button>
+</form>
+
+<!-- Filter tasks -->
+<form action="/" method="GET" class="filter-form">
+    <label>Filter by Status:</label>
+    <select name="status" onchange="this.form.submit()">
+        <option value="">All</option>
+        <option value="pending" <%= filter === 'pending' ? 'selected' : '' %>>Pending</option>
+        <option value="completed" <%= filter === 'completed' ? 'selected' : '' %>>Completed</option>
+        <option value="deleted" <%= filter === 'deleted' ? 'selected' : '' %>>Deleted</option>
+    </select>
+</form>
+
+<!-- Task List -->
+<ul class="task-list">
+    <% tasks.forEach(task => { %>
+        <li class="<%= task.status %>">
+            <h3><%= task.title %></h3>
+            <% if (task.description) { %>
+                <p><%= task.description %></p>
+            <% } %>
+            <p>Status: <%= task.status %></p>
+            <div class="task-actions">
+                <% if (task.status !== 'completed') { %>
+                    <form action="/tasks/<%= task._id %>/complete" method="POST">
+                        <button type="submit">Mark Completed</button>
+                    </form>
+                <% } %>
+                <% if (task.status !== 'deleted') { %>
+                    <form action="/tasks/<%= task._id %>/delete" method="POST">
+                        <button type="submit">Delete</button>
+                    </form>
+                <% } %>
+            </div>
+        </li>
+    <% }) %>
+</ul>
