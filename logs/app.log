@@ -129,3 +129,126 @@
 [2026-02-04 08:43:42] INFO: Server running on port 8000
 [2026-02-04 08:43:48] INFO: MongoDB connection open
 [2026-02-04 08:43:48] INFO: MongoDB connected successfully
+[2026-02-06 16:21:36] INFO: Server running on port 8000
+[2026-02-06 16:22:27] ERROR: MongoDB connection error: querySrv ETIMEOUT _mongodb._tcp.cluster0.snahcyo.mongodb.net
+[2026-02-12 18:50:18] INFO: Server running on port 8000
+[2026-02-12 18:50:18] ERROR: MongoDB connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.snahcyo.mongodb.net
+[2026-02-12 18:59:45] INFO: Server running on port 8000
+[2026-02-12 19:00:15] ERROR: MongoDB connection error: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+[2026-02-12 19:11:19] INFO: Server running on port 8000
+[2026-02-12 19:11:26] INFO: MongoDB connection open
+[2026-02-12 19:11:26] INFO: MongoDB connected successfully
+[2026-02-12 19:15:42] INFO: Server running on port 8000
+[2026-02-12 19:15:52] INFO: Server running on port 8000
+[2026-02-12 19:15:57] INFO: MongoDB connection open
+[2026-02-12 19:15:57] INFO: MongoDB connected successfully
+[2026-02-12 19:17:36] INFO: Server running on port 8000
+[2026-02-12 19:17:42] INFO: MongoDB connection open
+[2026-02-12 19:17:42] INFO: MongoDB connected successfully
+[2026-02-12 19:25:51] INFO: Server running on port 8000
+[2026-02-12 19:25:55] INFO: MongoDB connection open
+[2026-02-12 19:25:55] INFO: MongoDB connected successfully
+[2026-02-12 19:26:01] ERROR: Error: Failed to lookup view "layout" in views directory "C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\views"
+    at Function.render (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\express\lib\application.js:562:17)
+    at ServerResponse.render (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\express\lib\response.js:923:7)
+    at C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\express-ejs-layouts\lib\express-layouts.js:113:20
+    at renderTick (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\express\lib\view.js:154:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)
+[2026-02-12 19:27:31] INFO: Server running on port 8000
+[2026-02-12 19:27:41] INFO: MongoDB connection open
+[2026-02-12 19:27:41] INFO: MongoDB connected successfully
+[2026-02-12 19:27:47] ERROR: ReferenceError: C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\views\layout.ejs:10
+    8| </head>
+    9| <body>
+ >> 10|     <%- include('partials/header') %>
+    11| 
+    12|     <main class="container">
+    13|         <%- body %> <!-- Dynamic page content -->
+
+C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\views\partials\header.ejs:5
+    3|         <h1>TODO App for Developers</h1>
+    4|         <ul>
+ >> 5|             <% if (user) { %>
+    6|                 <li><a href="/logout">Logout</a></li>
+    7|             <% } else { %>
+    8|                 <li><a href="/login">Login</a></li>
+
+user is not defined
+    at eval (eval at compile (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\ejs\lib\cjs\ejs.js:614:18), <anonymous>:12:8)
+    at header (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\ejs\lib\cjs\ejs.js:643:23)
+    at include (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\ejs\lib\cjs\ejs.js:641:47)
+    at eval (eval at compile (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\ejs\lib\cjs\ejs.js:614:18), <anonymous>:12:17)
+    at layout (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\ejs\lib\cjs\ejs.js:643:23)
+    at tryHandleCache (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\ejs\lib\cjs\ejs.js:254:42)
+    at ejs.renderFile [as engine] (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\ejs\lib\cjs\ejs.js:447:12)
+    at View.render (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\express\lib\view.js:139:8)
+    at tryRender (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\express\lib\application.js:627:10)
+    at Function.render (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\express\lib\application.js:574:3)
+[2026-02-12 19:30:12] INFO: Server running on port 8000
+[2026-02-12 19:30:16] INFO: MongoDB connection open
+[2026-02-12 19:30:16] INFO: MongoDB connected successfully
+[2026-02-12 19:37:46] INFO: Server running on port 8000
+[2026-02-12 19:37:50] INFO: MongoDB connection open
+[2026-02-12 19:37:50] INFO: MongoDB connected successfully
+[2026-02-13 04:35:03] INFO: Server running on port 8000
+[2026-02-13 04:35:34] ERROR: MongoDB connection error: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/
+[2026-02-13 04:38:28] INFO: Server running on port 8000
+[2026-02-13 04:38:31] INFO: MongoDB connection open
+[2026-02-13 04:38:31] INFO: MongoDB connected successfully
+[2026-02-13 04:59:42] INFO: Server running on port 8000
+[2026-02-13 04:59:45] INFO: MongoDB connection open
+[2026-02-13 04:59:45] INFO: MongoDB connected successfully
+[2026-02-13 05:03:33] INFO: Server running on port 8000
+[2026-02-13 05:03:35] INFO: MongoDB connection open
+[2026-02-13 05:03:35] INFO: MongoDB connected successfully
+[2026-02-13 05:03:50] INFO: Server running on port 8000
+[2026-02-13 05:03:52] INFO: MongoDB connection open
+[2026-02-13 05:03:52] INFO: MongoDB connected successfully
+[2026-02-13 05:04:17] INFO: Server running on port 8000
+[2026-02-13 05:04:20] INFO: MongoDB connection open
+[2026-02-13 05:04:20] INFO: MongoDB connected successfully
+[2026-02-13 05:17:26] INFO: Server running on port 8000
+[2026-02-13 05:17:29] INFO: MongoDB connection open
+[2026-02-13 05:17:29] INFO: MongoDB connected successfully
+[2026-02-13 05:25:13] ERROR: ValidationError: Task validation failed: userId: Path `userId` is required.
+    at Document.invalidate (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\mongoose\lib\document.js:3385:32)
+    at validatePath (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\mongoose\lib\document.js:3160:13)
+    at async Promise.all (index 0)
+    at async model.$__validate (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\mongoose\lib\document.js:3101:3)
+    at async model.validate (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\mongoose\lib\document.js:2672:5)
+    at async model.validateBeforeSave (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\mongoose\lib\plugins\validateBeforeSave.js:34:7)
+    at async Kareem.execPre (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\kareem\index.js:65:24)
+    at async model.$__save (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\hp\OneDrive\Desktop\TODO APPLICATION\node_modules\mongoose\lib\model.js:2714:9
+[2026-02-13 05:30:59] INFO: Server running on port 8000
+[2026-02-13 05:31:01] INFO: MongoDB connection open
+[2026-02-13 05:31:01] INFO: MongoDB connected successfully
+[2026-02-13 05:31:28] INFO: Server running on port 8000
+[2026-02-13 05:31:31] INFO: MongoDB connection open
+[2026-02-13 05:31:31] INFO: MongoDB connected successfully
+[2026-02-13 05:32:10] INFO: Server running on port 8000
+[2026-02-13 05:32:34] INFO: Server running on port 8000
+[2026-02-13 05:32:36] INFO: MongoDB connection open
+[2026-02-13 05:32:36] INFO: MongoDB connected successfully
+[2026-02-13 05:34:17] INFO: Server running on port 8000
+[2026-02-13 05:34:19] INFO: MongoDB connection open
+[2026-02-13 05:34:19] INFO: MongoDB connected successfully
+[2026-02-13 05:34:25] INFO: Server running on port 8000
+[2026-02-13 05:34:27] INFO: MongoDB connection open
+[2026-02-13 05:34:27] INFO: MongoDB connected successfully
+[2026-02-13 05:34:51] INFO: Server running on port 8000
+[2026-02-13 05:34:53] INFO: MongoDB connection open
+[2026-02-13 05:34:53] INFO: MongoDB connected successfully
+[2026-02-13 05:35:57] INFO: Server running on port 8000
+[2026-02-13 05:35:59] INFO: MongoDB connection open
+[2026-02-13 05:35:59] INFO: MongoDB connected successfully
+[2026-02-13 05:38:15] INFO: Server running on port 8000
+[2026-02-13 05:38:18] INFO: MongoDB connection open
+[2026-02-13 05:38:18] INFO: MongoDB connected successfully
+[2026-02-13 05:43:17] INFO: Server running on port 8000
+[2026-02-13 05:43:20] INFO: MongoDB connection open
+[2026-02-13 05:43:20] INFO: MongoDB connected successfully
+[2026-02-13 05:43:23] INFO: Server running on port 8000
+[2026-02-13 05:43:25] INFO: MongoDB connection open
+[2026-02-13 05:43:25] INFO: MongoDB connected successfully

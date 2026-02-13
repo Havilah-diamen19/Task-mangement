@@ -2,9 +2,20 @@ import Task from "../models/Task.js"; // Make sure the filename matches exactly
 
 export const createTask = async (req, res, next) => {
   try {
+     
+    console.log("SESSION:", req.session);
+    if (!req.session.userId) {
+      return res.status(401).json({ success: false, message: "Unauthorized" });
+    }
+
     const { title } = req.body;
-    const task = await Task.create({ title, user: req.session.userId });
-    res.status(201).json({ success: true, task });
+
+    const task = await Task.create({
+      title,
+      userId: req.session.userId
+    });
+   res.redirect("/dashboard");
+
   } catch (err) {
     next(err);
   }
@@ -62,3 +73,5 @@ export const deleteTask = async (req, res, next) => {
     next(err);
   }
 };
+
+
